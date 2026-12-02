@@ -1,6 +1,6 @@
 context:
   name: evo
-  version: "1.38.2"
+  version: "1.38.3"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-    sha256: 2ff4ed9a4cadd6083fb00852ef9070c1c6c2a06d2b4ad85eae7dafa33d68caf5
+    sha256: 505b3743d1ea51f8d0ea893828bb71a0541fefc9b355a4aa8dd91c5b80f036b8
 
 build:
   noarch: python
